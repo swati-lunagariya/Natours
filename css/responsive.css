@@ -1,0 +1,778 @@
+@media (max-width: 1200px) {
+    body {
+        padding: 0;
+    }
+
+    .row {
+        max-width: 100rem;
+        padding: 0 3rem;
+    }
+    
+}
+
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .section-features .row {
+        max-width: 95%;
+    }
+
+    .section-features .row .col-1-of-4 {
+        width: calc((100% - (3 * 2.5rem)) / 4) !important;
+        margin-right: 2.5rem !important;
+        float: left !important;
+    }
+
+    .section-features .row .col-1-of-4:last-child {
+        margin-right: 0 !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .section-features .row .col-1-of-4 {
+        width: 100% !important;
+        margin-right: 0 !important;
+        margin-bottom: 4rem;
+        float: none;
+    }
+
+    .section-features .row .col-1-of-4:last-child {
+        margin-bottom: 0;
+    }
+}
+
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .feature-box {
+        padding: 2rem;
+        font-size: 1.3rem;
+    }
+
+    .icon-class {
+        max-width: 70px;
+        max-height: 70px;
+    }
+
+    
+}
+
+@media (max-width: 768px) and (min-width: 481px) {
+    .feature-box {
+        padding: 2rem;
+        font-size: 1.3rem;
+    }
+
+  
+
+    .icon-class {
+        max-width: 60px;
+        max-height: 60px;
+    }
+
+}
+
+
+@media (min-width: 1920px) {
+    .icon-class {
+        max-width: 100px;
+        max-height: 100px;
+    }
+
+}
+
+
+
+
+
+
+@media (max-width: 360px) {
+    .feature-box {
+        padding: 1.5rem;
+        font-size: 1.1rem;
+    }
+}
+
+
+
+@media(max-width: 900px){
+    html {
+        font-size: 56.25%;
+    }
+    
+    body {
+        padding: 0;
+    }
+    
+    
+    .row {
+        padding: 0 3rem;
+    }
+    
+    .row .col-1-of-2 {
+        width: 100%;
+        margin-bottom: 4rem;
+    }
+    
+    .row .col-1-of-4 {
+        width: calc(50% - 3rem);
+        margin-right: 6rem;
+        margin-bottom: 4rem;
+    }
+    
+    .row .col-1-of-4:nth-child(2n) {
+        margin-right: 0;
+    }
+      
+    .row .col-1-of-3 {
+        width: calc(50% - 3rem);
+        margin-bottom: 4rem;
+    }
+    
+    .row .col-1-of-3:nth-child(3) {
+        width: 100%;
+        margin-right: 0;
+    }
+    
+    .composition__photo {
+        float: left;
+        position: relative;
+        width: 33.33333333%;
+        margin-bottom: 2rem;
+        box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.2);
+        left: 0 !important;
+    }
+    
+    .composition__photo--p1 {
+        top: 0;
+        transform: scale(1.2);
+    }
+    
+    .composition__photo--p2 {
+        top: -1rem;
+        transform: scale(1.3);
+        z-index: 10;
+    }
+    
+    .composition__photo--p3 {
+        top: 1rem;
+        transform: scale(1.1);
+    }
+}
+
+@media(max-width:1025px){
+    body{
+        padding: 0rem;
+    }
+
+    .header{
+        height: 95vh;
+        overflow-x: hidden;
+    }
+    
+    .heading-secondary{
+        font-size: 3rem;
+    }
+    
+    .row{
+        padding: 0 4rem;
+    }
+    
+    .row .col-1-of-3 {
+        width: calc(50% - 3rem);
+        margin-bottom: 4rem;
+    }
+    
+    .row .col-1-of-3:nth-child(3) {
+        width: 100%;
+        margin-right: 0;
+    }
+
+
+    .card{
+        height: auto;
+        perspective: none;
+    }
+
+    .card__side{
+        position: relative;
+        height: auto;
+        transform: rotateY(0) !important;
+        box-shadow: none;
+    }
+
+    .card__side--back{
+        clip-path: none;
+    }
+
+    .card__cta{
+        position: relative;
+        top:0;
+        left: 0;
+        transform: translate(0);
+        padding: 3rem;
+    }
+
+    .card__price-box{
+        margin-bottom: 3rem;
+    }
+
+    .card:hover .card__side--front,
+    .card:hover .card__side--back{
+        transform: rotateY(0);
+    }
+    
+    .row:not(:last-child){
+        margin-bottom: 8rem;
+    }
+
+    .story{
+        width: 75%;
+        padding: 5rem;
+    }
+
+}
+
+@media(max-width:768px){
+    html {
+        font-size: 56.25%;
+    }
+    
+    body{
+        padding: 0rem;
+    }
+    
+    .header{
+        height: 100vh;
+        overflow-x: hidden;
+    }
+    
+    .header__text-box {
+        width: 90%;
+        left: 50%;
+    }
+    
+    
+    .row{
+        max-width: 100%;
+        padding: 0 3rem;
+    }
+    
+    .row [class^="col-"] {
+        width: 100% !important;
+        float: none;
+        margin-right: 0;
+        margin-bottom: 4rem;
+    }
+    
+    .row .col-1-of-2 {
+        width: 100% !important;
+    }
+    
+    .row .col-1-of-3 {
+        width: 100% !important;
+    }
+    
+    .row .col-1-of-4 {
+        width: calc(50% - 3rem) !important;
+        margin-right: 3rem;
+        margin-bottom: 4rem;
+    }
+    
+    .row .col-1-of-4:nth-child(2n) {
+        margin-right: 0;
+    }
+
+    .section-about{
+        padding: 25rem 1rem 15rem;
+        margin-top: -20vh;
+    }
+    
+    .composition{
+        padding: 2rem 0;
+    }
+    
+    .composition__photo {
+        float: left;
+        position: relative;
+        width: 33.33333333%;
+        margin-bottom: 2rem;
+        box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.2);
+        left: 0 !important;
+    }
+    
+    .composition__photo--p1 {
+        top: 0;
+        transform: scale(1.1);
+    }
+    
+    .composition__photo--p2 {
+        top: -0.8rem;
+        transform: scale(1.2);
+        z-index: 10;
+    }
+    
+    .composition__photo--p3 {
+        top: 0.8rem;
+        transform: scale(1);
+    }
+
+    .story{
+        width: 100%;
+        padding: 4rem;
+        transform: skewX(-8deg);
+        padding-left: 6rem;
+    }
+    
+    .story__shape{
+        width: 12rem;
+        height: 12rem;
+    }
+    
+    .story__text{
+        transform: skewX(8deg);
+    }
+    
+    .story__img{
+        transform: translateX(-3rem) scale(1.3);
+        height: 100%;
+    }
+    
+    .row:not(:last-child){
+        margin-bottom: 6rem;
+    }
+
+    .feature-box{
+        padding: 2rem;
+    }
+    
+    .icon-class {
+        height: 30%;
+        width: 30%;
+    }
+    
+    .header__text-box {
+        width: 90%;
+    }
+
+    
+    .card__heading {
+        font-size: 2.2rem;
+        top: 10rem;
+    }
+
+        .header__logo-box {
+        left: 6rem;
+        top: 6rem;
+    }
+
+    .section-about {
+        margin-top: -20vh;
+        padding: 20rem 1rem 15rem;
+    }
+
+    .section-features {
+        padding: 20rem 1rem 15rem;
+    }
+
+    .section-stories {
+        padding: 10rem 0;
+    }
+
+    .bg-video {
+        height: 100%;
+    }
+    
+}
+
+@media(max-width:480px){
+    html{
+        font-size: 50%;
+        overflow-x: hidden;
+    }
+
+    body{
+        padding: 0rem;
+        overflow-x: hidden;
+    }
+
+    .row{
+        padding: 0 2rem;
+    }
+    
+    .heading-secondary{
+        font-size: 2rem;
+    }
+
+    
+    .header__logo-box {
+        left: 4rem;
+        top: 4rem;
+    }
+    
+    .header__logo {
+        height: 3rem;
+    }
+
+    .header{
+        height: 100vh;
+        overflow: hidden;
+    }
+    
+    .header__text-box {
+        width: 90%;
+        padding: 0 1rem;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+
+    .heading-tertiary {
+        font-size: 1.2rem;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+    
+    .row [class^='col-']{
+        width: 100% !important;
+        float: none;
+        margin-right: 0;
+        margin-bottom: 4rem;
+    }
+        
+    .row .col-1-of-4 {
+        width: 100% !important;
+        margin-right: 0;
+    }
+    
+    .section-about{
+        padding: 20rem 1rem 10rem;
+        margin-top: -15vh;
+    }
+    
+    
+    .composition__photo {
+        float: left;
+        position: relative;
+        width: 33.33333333%;
+        margin-bottom: 2rem;
+        box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.2);
+        left: 0 !important;
+    }
+    
+    .composition__photo--p1 {
+        top: 0;
+        transform: scale(1);
+    }
+    
+    .composition__photo--p2 {
+        top: -0.5rem;
+        transform: scale(1);
+        z-index: 10;
+    }
+    
+    .composition__photo--p3 {
+        top: 0.5rem;
+        transform: scale(1);
+    }
+    
+    .story{
+        width: 100%;
+        padding: 3rem;
+        transform: skewX(0deg);
+        padding-left: 4rem;
+    }
+    
+    .story__shape{
+        width: 10rem;
+        height: 10rem;
+        transform: translateX(-2rem) skewX(0deg);
+    }
+    
+    .story__text{
+        transform: skewX(0deg);
+    }
+    
+    .story__img{
+        transform: translateX(-2rem) scale(1.2);
+        height: 100%;
+    }
+
+    .row:not(:last-child){
+        margin-bottom: 6rem;
+    }
+
+    
+    .header__text-box {
+        width: 90%;
+        padding: 0 1rem;
+    }
+
+    
+    .card__heading {
+        font-size: 1.8rem;
+        top: 8rem;
+        right: 1rem;
+    }
+    
+    .card__price-value {
+        font-size: 4rem;
+    }
+    
+    
+    .feature-box__text {
+        font-size: 1.3rem;
+    }
+    
+    .heading-tertiary {
+        font-size: 1.2rem;
+    }
+
+
+    .section-about {
+        margin-top: -15vh;
+        padding: 15rem 1rem 10rem;
+    }
+
+    .section-features {
+        padding: 15rem 1rem 10rem;
+    }
+
+    .feature-box {
+        padding: 1.8rem;
+        font-size: 1.2rem;
+    }
+
+    .icon-class {
+        max-width: 50px;
+        max-height: 50px;
+    }
+
+    .section-stories {
+        padding: 8rem 0;
+    }
+}
+
+@media (max-width:75em) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .heading_secondary {
+        font-size: 3rem;
+    }
+
+    .tour__card-side {
+        height: 48rem;
+    }
+
+    .tour__card-pic {
+        height: 21rem;
+    }
+
+    .tour__card-details {
+        padding: 2rem;
+    }
+
+    .tour__card-heading {
+        top: 11rem;
+    }
+    .tours__content {
+        max-width: 98%;
+        gap: 5rem;
+    }
+
+    .book_form {
+        width: 70%;
+    }
+
+    .booking_container{
+        max-width: 96%;
+    }
+
+    .about_content,
+    .features,
+    .feedback_container,
+    .booking_container,
+    .footer_content {
+        max-width: 96%;
+    }
+
+    .footer_content {
+        gap: 12rem;
+    }
+}
+
+/* @media (max-width:56.25em) {
+     html {
+        font-size: 50%;
+    }
+
+   
+} */
+
+
+
+@media (max-width:25em) {
+      .tours__card {
+        max-width: 38rem;
+    }
+
+    .book_block {
+        width: 88%;
+    }
+
+}
+
+@media (min-width:90em) {
+
+    .about_content,
+    .features,
+    .tours__content,
+    .feedback_container,
+    .booking_container,
+    .footer_content {
+        max-width: 115rem;
+    }
+}
+
+/* BREAKPOINT 768PX */
+
+@media(max-width:48em) {
+
+
+    .book_block {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    .book_form {
+        width: 100%;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .form_group_radio {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .form_group_radio {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .footer_content {
+        max-width: 60%;
+        grid-template-columns: 1fr;
+        margin: 0 auto;
+    }
+
+    .footer_text {
+        max-width: 100%;
+        justify-self: center;
+    }
+
+     .heading-primary--main{
+        letter-spacing: 2rem;
+        font-size: 5rem;    }
+
+    .heading-primary--sub{
+        letter-spacing: 0.75rem;
+    }
+
+    .heading-secondary{
+        font-size: 2.8rem;
+
+    }
+
+     .section__tours {
+        padding: 15rem 0 10rem 0;
+    }
+
+    .tours__content {
+        grid-template-columns: 1fr;
+    }
+
+    .tours__card {
+        width: 45rem;
+        margin: 0 auto;
+        max-width: 38rem;
+    }
+
+    .tour__card-heading {
+        top: 12rem;
+    }
+
+
+}
+
+/* BREAKPOINT 600 px */
+
+@media (max-width:37.5em) {
+
+    body{
+        padding: 0;
+    }
+
+
+    .header {
+        clip-path: polygon(0px 0px, 100% 0px, 100% 85vh, 0px 100%);
+    }
+    .heading-primary--main{
+        letter-spacing: 1rem;
+        font-size: 5rem;
+    }
+
+    .heading-primary--sub{
+        letter-spacing: 0.5rem;
+    }
+
+    .heading-secondary{
+        font-size: 2.5rem;
+
+    }
+
+    .section_booking {
+        padding: 10rem 0;
+    }
+
+    .feedback_item {
+        transform: skewX(0);
+        width: 90%;
+    }
+
+    .feedback_item>* {
+        transform: skewX(0);
+    }
+
+    .book_block {
+        width: 80%;
+        margin: 0 auto;
+    }
+    .navigation__button,
+    .navigation__bg {
+        top: 3rem;
+        right: 3rem
+    }
+
+
+    .footer_content {
+        max-width: 45rem;
+    }
+
+    .footer_list {
+        flex-wrap: wrap;
+    }
+
+    .footer {
+        padding: 7rem;
+    }
+      .section__tours {
+        padding: 25rem 0 10rem 0;
+    }
+
+}
+
+@media (min-width:112.5em) {
+    html {
+        font-size: 75%;
+    }
+
+}
